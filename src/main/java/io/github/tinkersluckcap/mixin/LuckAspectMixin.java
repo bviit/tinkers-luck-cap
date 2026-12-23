@@ -10,6 +10,6 @@ import slimeknights.tconstruct.tools.modifiers.ModLuck;
 abstract class LuckAspectMixin {
     @ModifyConstant(method = "<init>", constant = @Constant(intValue = 3), require = 1, allow = 1)
     private static int tinkersluckcap$progressLimit(int original) {
-        return TinkersLuckCap.getMaxLuckLevel();
+        return TinkersLuckCap.getInitialLuckLimit(original);
     }
 }

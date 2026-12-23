@@ -20,10 +20,12 @@
 
 ## 配置
 
-编辑游戏实例下的 `config/tinkersluckcap.cfg`。默认上限是 **3**，允许设置 **1–255**。保存后重启游戏或服务端使配置生效。
+未安装 Tinkers' Modifier Modifier（TMM）时，编辑游戏实例下的 `config/tinkersluckcap.cfg`。默认上限是 **3**，允许设置 **1–255**。保存后重启游戏或服务端使配置生效。
 
 ```properties
 general {
     I:maxLuckLevel=3
 }
 ```
+
+同时安装 Tinkers' Modifier Modifier（TMM）时，在 `config/tconmodmod.json` 里用 `max_level` 设置 `luck` 的上限。这个上限同时用于装配台强化、时运和抢夺。TMM 未设置 `luck` 的上限时，使用匠魂默认的 3 级。

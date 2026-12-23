@@ -23,6 +23,10 @@ public final class TinkersLuckCap implements ILateMixinLoader {
         return Settings.MAX_LUCK_LEVEL;
     }
 
+    public static int getInitialLuckLimit(int vanillaLimit) {
+        return Loader.isModLoaded("tconmodmod") ? vanillaLimit : getMaxLuckLevel();
+    }
+
     private static final class Settings {
         private static final int MAX_LUCK_LEVEL = load();
 
