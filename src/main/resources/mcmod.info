@@ -1,0 +1,9 @@
+[
+  {
+    "modid": "tinkersluckcap",
+    "name": "Tinkers Luck Cap",
+    "description": "Configurable maximum level for the Tinkers Construct Luck modifier.",
+    "version": "1.0.0",
+    "mcversion": "1.12.2"
+  }
+]

@@ -1,0 +1,35 @@
+buildscript {
+    repositories {
+        mavenLocal()
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:3.0.197'
+    }
+}
+        
+apply plugin: 'net.minecraftforge.gradle'
+
+group = 'io.github.tinkersluckcap'
+version = '1.0.0'
+archivesBaseName = 'tinkersluckcap'
+sourceCompatibility = targetCompatibility = '1.8'
+
+minecraft {
+    mappings channel: 'snapshot', version: '20171003-1.12'
+}
+
+repositories {
+    maven { url = 'https://maven.cleanroommc.com' }
+    maven { url = 'https://www.cursemaven.com' }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2859'
+    compileOnly('zone.rong:mixinbooter:10.7') { transitive = false }
+    compileOnly('curse.maven:tinkers-construct-74072:2902483') { transitive = false }
+}
+
+jar.finalizedBy('reobfJar')
+
